@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Practice Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .container {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            width: 300px;
+            text-align: center;
+        }
+
+        button {
+            padding: 10px 15px;
+            border: none;
+            background: #007bff;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        #output {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>JS Webpage Demo</h2>
+
+        <button onclick="showGreeting()">Click Me</button>
+
+        <div id="output"></div>
+    </div>
+
+    <script>
+        // 1. Variable storing the user's name
+        let userName = "Chiamaka";
+        let age = 20;
+
+        // 2. Condition checking if user is above 18
+        let ageMessage = "";
+        if (age > 18) {
+            ageMessage = "You are an adult.";
+        } else {
+            ageMessage = "You are not an adult yet.";
+        }
+
+        // 3. Loop that counts from 1 to 5
+        let loopOutput = "";
+        for (let i = 1; i <= 5; i++) {
+            loopOutput += i + " ";
+        }
+
+        // 4. Function that displays a greeting message
+        function showGreeting() {
+            document.getElementById("output").innerHTML =
+                "Hello, " + userName + "!<br>" +
+                ageMessage + "<br>" +
+                "Counting: " + loopOutput;
+        }
+    </script>
+
+</body>
+</html>
